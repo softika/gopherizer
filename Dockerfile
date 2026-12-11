@@ -42,7 +42,7 @@ RUN --mount=type=cache,target=/go/pkg/mod/ \
 # The base image is pinned to a minor version so builds are reproducible.
 # Dependabot proposes updates; pin to a digest as well if you need the build to
 # be byte-identical across rebuilds.
-FROM alpine:3.24 AS final
+FROM alpine:3.25 AS final
 
 # Install any runtime dependencies that are needed to run your application.
 # Leverage a cache mount to /var/cache/apk/ to speed up subsequent builds.
